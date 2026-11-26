@@ -1,0 +1,138 @@
+{
+  "model": "camembert_pipeline_aspect_then_polarity",
+  "train_domain": "electronique",
+  "eval_domain": "mode",
+  "seed": 42,
+  "epochs": 3,
+  "selected_aspect_epoch": 2,
+  "selected_polarity_epoch": 3,
+  "n_train": 348,
+  "n_eval": 71,
+  "n_polarity_train_mentions": 1227,
+  "device": "cuda",
+  "review_macro_f1_12_labels": 0.4975913511472005,
+  "per_label": {
+    "PRIX_POS": {
+      "support": 10,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 61,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "PRIX_NEG": {
+      "support": 4,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "tn": 65,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    "PRIX_NEU": {
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 68,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "LIVRAISON_POS": {
+      "support": 11,
+      "tp": 11,
+      "fp": 3,
+      "fn": 0,
+      "tn": 57,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88
+    },
+    "LIVRAISON_NEG": {
+      "support": 10,
+      "tp": 8,
+      "fp": 3,
+      "fn": 2,
+      "tn": 58,
+      "precision": 0.7272727272727273,
+      "recall": 0.8,
+      "f1": 0.761904761904762
+    },
+    "LIVRAISON_NEU": {
+      "support": 0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0,
+      "tn": 67,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "QUALITE_POS": {
+      "support": 42,
+      "tp": 41,
+      "fp": 6,
+      "fn": 1,
+      "tn": 23,
+      "precision": 0.8723404255319149,
+      "recall": 0.9761904761904762,
+      "f1": 0.9213483146067415
+    },
+    "QUALITE_NEG": {
+      "support": 41,
+      "tp": 40,
+      "fp": 4,
+      "fn": 1,
+      "tn": 26,
+      "precision": 0.9090909090909091,
+      "recall": 0.975609756097561,
+      "f1": 0.9411764705882352
+    },
+    "QUALITE_NEU": {
+      "support": 4,
+      "tp": 1,
+      "fp": 7,
+      "fn": 3,
+      "tn": 60,
+      "precision": 0.125,
+      "recall": 0.25,
+      "f1": 0.16666666666666666
+    },
+    "SERVICE_POS": {
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 68,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "SERVICE_NEG": {
+      "support": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "tn": 66,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "SERVICE_NEU": {
+      "support": 6,
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "tn": 65,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5
+    }
+  },
+  "aspect_dev_macro_f1": 0.8008487958941966,
+  "polarity_dev_macro_f1": 0.8065186275712591
+}

@@ -1,0 +1,3 @@
+source,target,seed,sans_DAPT,avec_DAPT,delta_DAPT,selected_epoch_base,selected_epoch_DAPT,n_unlabeled_MLM
+electronique,mode,42,0.3419594344182317,0.2753467016491754,-0.06661273276905627,3,3,1500
+mode,electronique,42,0.3502251957086697,0.34027936133914394,-0.009945834369525786,3,3,1500

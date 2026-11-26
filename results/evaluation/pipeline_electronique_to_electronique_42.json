@@ -1,0 +1,281 @@
+{
+  "model_group": "pipeline",
+  "prediction_file": "results\\pipeline\\predictions_electronique_to_electronique_42.jsonl",
+  "n_gold": 147,
+  "n_matched": 76,
+  "metrics": {
+    "n": 76,
+    "macro_f1_12_labels": 0.49378793584401065,
+    "exact_set_match": 0.5921052631578947,
+    "per_label": {
+      "PRIX_POS": {
+        "support": 21,
+        "tp": 20,
+        "fp": 1,
+        "fn": 1,
+        "tn": 54,
+        "precision": 0.9523809523809523,
+        "recall": 0.9523809523809523,
+        "f1": 0.9523809523809523,
+        "binary_confusion_matrix": [
+          [
+            54,
+            1
+          ],
+          [
+            1,
+            20
+          ]
+        ]
+      },
+      "PRIX_NEG": {
+        "support": 6,
+        "tp": 3,
+        "fp": 1,
+        "fn": 3,
+        "tn": 69,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6,
+        "binary_confusion_matrix": [
+          [
+            69,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "PRIX_NEU": {
+        "support": 0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 74,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "binary_confusion_matrix": [
+          [
+            74,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "LIVRAISON_POS": {
+        "support": 14,
+        "tp": 14,
+        "fp": 2,
+        "fn": 0,
+        "tn": 60,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "binary_confusion_matrix": [
+          [
+            60,
+            2
+          ],
+          [
+            0,
+            14
+          ]
+        ]
+      },
+      "LIVRAISON_NEG": {
+        "support": 5,
+        "tp": 5,
+        "fp": 3,
+        "fn": 0,
+        "tn": 68,
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692307692307693,
+        "binary_confusion_matrix": [
+          [
+            68,
+            3
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "LIVRAISON_NEU": {
+        "support": 1,
+        "tp": 0,
+        "fp": 7,
+        "fn": 1,
+        "tn": 68,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "binary_confusion_matrix": [
+          [
+            68,
+            7
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "QUALITE_POS": {
+        "support": 53,
+        "tp": 50,
+        "fp": 4,
+        "fn": 3,
+        "tn": 19,
+        "precision": 0.9259259259259259,
+        "recall": 0.9433962264150944,
+        "f1": 0.9345794392523364,
+        "binary_confusion_matrix": [
+          [
+            19,
+            4
+          ],
+          [
+            3,
+            50
+          ]
+        ]
+      },
+      "QUALITE_NEG": {
+        "support": 41,
+        "tp": 38,
+        "fp": 5,
+        "fn": 3,
+        "tn": 30,
+        "precision": 0.8837209302325582,
+        "recall": 0.926829268292683,
+        "f1": 0.9047619047619047,
+        "binary_confusion_matrix": [
+          [
+            30,
+            5
+          ],
+          [
+            3,
+            38
+          ]
+        ]
+      },
+      "QUALITE_NEU": {
+        "support": 7,
+        "tp": 3,
+        "fp": 11,
+        "fn": 4,
+        "tn": 58,
+        "precision": 0.21428571428571427,
+        "recall": 0.42857142857142855,
+        "f1": 0.2857142857142857,
+        "binary_confusion_matrix": [
+          [
+            58,
+            11
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "SERVICE_POS": {
+        "support": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "binary_confusion_matrix": [
+          [
+            75,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "SERVICE_NEG": {
+        "support": 4,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "tn": 72,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "binary_confusion_matrix": [
+          [
+            72,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "SERVICE_NEU": {
+        "support": 7,
+        "tp": 3,
+        "fp": 1,
+        "fn": 4,
+        "tn": 68,
+        "precision": 0.75,
+        "recall": 0.42857142857142855,
+        "f1": 0.5454545454545454,
+        "binary_confusion_matrix": [
+          [
+            68,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "per_aspect": {
+      "PRIX": {
+        "support": 27,
+        "micro_f1": 0.8518518518518519,
+        "macro_f1_over_polarities": 0.5174603174603174
+      },
+      "LIVRAISON": {
+        "support": 20,
+        "micro_f1": 0.7450980392156863,
+        "macro_f1_over_polarities": 0.5675213675213676
+      },
+      "QUALITE": {
+        "support": 101,
+        "micro_f1": 0.8584905660377359,
+        "macro_f1_over_polarities": 0.7083518765761756
+      },
+      "SERVICE": {
+        "support": 12,
+        "micro_f1": 0.375,
+        "macro_f1_over_polarities": 0.1818181818181818
+      }
+    }
+  },
+  "bootstrap_macro_f1_95ci": {
+    "replicates": 1000,
+    "seed": 42,
+    "low": 0.4204008102034418,
+    "high": 0.5442952980996459
+  }
+}

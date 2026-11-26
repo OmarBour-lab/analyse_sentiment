@@ -1,0 +1,39 @@
+{
+  "aspect_implicite_flagged": {
+    "n": 56,
+    "n_errors": 22,
+    "review_exact_error_rate": 0.39285714285714285
+  },
+  "aspect_implicite_not_flagged": {
+    "n": 15,
+    "n_errors": 8,
+    "review_exact_error_rate": 0.5333333333333333
+  },
+  "ironie_flagged": {
+    "n": 1,
+    "n_errors": 0,
+    "review_exact_error_rate": 0.0
+  },
+  "ironie_not_flagged": {
+    "n": 70,
+    "n_errors": 30,
+    "review_exact_error_rate": 0.42857142857142855
+  },
+  "negation_flagged": {
+    "n": 28,
+    "n_errors": 15,
+    "review_exact_error_rate": 0.5357142857142857
+  },
+  "negation_not_flagged": {
+    "n": 43,
+    "n_errors": 15,
+    "review_exact_error_rate": 0.3488372093023256
+  },
+  "n_matched": 71,
+  "n_prediction_mismatches": 30,
+  "test_flag_support": {
+    "ironie": 2,
+    "negation": 61,
+    "aspect_implicite": 120
+  }
+}

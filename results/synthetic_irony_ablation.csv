@@ -1,0 +1,3 @@
+target_domain,seed,real_macro_f1,synthetic_augmented_macro_f1,delta_macro_f1,n_synthetic_train,natural_irony_test_n,natural_irony_exact_error_rate
+electronique,42,0.49378793584401065,0.6011139993705221,0.10732606352651147,100,1,1.0
+mode,42,0.4975913511472005,0.5044866547899914,0.006895303642790951,100,1,0.0

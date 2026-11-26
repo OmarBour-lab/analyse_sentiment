@@ -1,0 +1,72 @@
+{
+  "n_common_completed": 200,
+  "n_only_a": 0,
+  "n_only_b": 0,
+  "annotators": {
+    "a": {
+      "provenance": [
+        "Annoteur A"
+      ],
+      "type_annotation": [
+        "humaine"
+      ]
+    },
+    "b": {
+      "provenance": [
+        "Annoteur Humain B"
+      ],
+      "type_annotation": [
+        "humaine"
+      ]
+    }
+  },
+  "agreement_type": "human_human",
+  "per_aspect": {
+    "PRIX": {
+      "n_reviews": 200,
+      "n_both_present_single_polarity": 46,
+      "kappa_presence": 1.0,
+      "kappa_aspect_polarity": 0.986396408651884,
+      "kappa_polarity_conditional": 0.9138576779026217
+    },
+    "LIVRAISON": {
+      "n_reviews": 200,
+      "n_both_present_single_polarity": 52,
+      "kappa_presence": 0.9876665022200296,
+      "kappa_aspect_polarity": 0.9888635224678434,
+      "kappa_polarity_conditional": 1.0
+    },
+    "QUALITE": {
+      "n_reviews": 200,
+      "n_both_present_single_polarity": 125,
+      "kappa_presence": 0.895104895104895,
+      "kappa_aspect_polarity": 0.9506016019194804,
+      "kappa_polarity_conditional": 1.0
+    },
+    "SERVICE": {
+      "n_reviews": 200,
+      "n_both_present_single_polarity": 19,
+      "kappa_presence": 1.0,
+      "kappa_aspect_polarity": 0.9529467121515115,
+      "kappa_polarity_conditional": 0.9099526066350712
+    }
+  },
+  "macro_kappa_presence": 0.989466754443713,
+  "kappa_aspect_polarity_all": 0.975983319323603,
+  "kappa_polarity_conditional_all": 0.9839240043843624,
+  "flags": {
+    "ironie": {
+      "kappa": 0.7975708502024295,
+      "n_reviews": 200
+    },
+    "aspect_implicite": {
+      "kappa": 0.41860465116279066,
+      "n_reviews": 200
+    },
+    "negation": {
+      "kappa": 0.903267411865864,
+      "n_reviews": 200
+    }
+  },
+  "exact_span_set_agreement": 0.355
+}

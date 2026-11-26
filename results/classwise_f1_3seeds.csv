@@ -1,0 +1,145 @@
+modele,entrainement,evaluation,label,f1_moyen,f1_ecart_type,support_moyen
+CamemBERT joint,electronique,electronique,LIVRAISON_NEG,0.0,0.0,5.0
+CamemBERT joint,electronique,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+CamemBERT joint,electronique,electronique,LIVRAISON_POS,0.29629629629629634,0.5132002392796674,14.0
+CamemBERT joint,electronique,electronique,PRIX_NEG,0.0,0.0,6.0
+CamemBERT joint,electronique,electronique,PRIX_NEU,0.0,0.0,0.0
+CamemBERT joint,electronique,electronique,PRIX_POS,0.9922480620155039,0.013426750446270367,21.0
+CamemBERT joint,electronique,electronique,QUALITE_NEG,0.9091691811567828,0.010332135056768452,41.0
+CamemBERT joint,electronique,electronique,QUALITE_NEU,0.0,0.0,7.0
+CamemBERT joint,electronique,electronique,QUALITE_POS,0.9166476798055746,0.01044870962283842,53.0
+CamemBERT joint,electronique,electronique,SERVICE_NEG,0.0,0.0,4.0
+CamemBERT joint,electronique,electronique,SERVICE_NEU,0.0,0.0,7.0
+CamemBERT joint,electronique,electronique,SERVICE_POS,0.0,0.0,1.0
+CamemBERT joint,electronique,mode,LIVRAISON_NEG,0.11111111111111112,0.1924500897298753,10.0
+CamemBERT joint,electronique,mode,LIVRAISON_NEU,0.0,0.0,0.0
+CamemBERT joint,electronique,mode,LIVRAISON_POS,0.24561403508771928,0.42541598782393475,11.0
+CamemBERT joint,electronique,mode,PRIX_NEG,0.0,0.0,4.0
+CamemBERT joint,electronique,mode,PRIX_NEU,0.0,0.0,3.0
+CamemBERT joint,electronique,mode,PRIX_POS,0.9086748491782818,0.038903270484364996,10.0
+CamemBERT joint,electronique,mode,QUALITE_NEG,0.8991008991008992,0.017303204870818028,41.0
+CamemBERT joint,electronique,mode,QUALITE_NEU,0.0,0.0,4.0
+CamemBERT joint,electronique,mode,QUALITE_POS,0.9044605167294547,0.03867363798072248,42.0
+CamemBERT joint,electronique,mode,SERVICE_NEG,0.1111111111111111,0.19245008972987526,5.0
+CamemBERT joint,electronique,mode,SERVICE_NEU,0.0,0.0,6.0
+CamemBERT joint,electronique,mode,SERVICE_POS,0.0,0.0,3.0
+CamemBERT joint,mode,electronique,LIVRAISON_NEG,0.49259259259259264,0.04490502093697086,5.0
+CamemBERT joint,mode,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+CamemBERT joint,mode,electronique,LIVRAISON_POS,0.8764598842018197,0.028700199963691195,14.0
+CamemBERT joint,mode,electronique,PRIX_NEG,0.0,0.0,6.0
+CamemBERT joint,mode,electronique,PRIX_NEU,0.0,0.0,0.0
+CamemBERT joint,mode,electronique,PRIX_POS,0.9410403325469049,0.03254217910276499,21.0
+CamemBERT joint,mode,electronique,QUALITE_NEG,0.9560122021185787,0.024480362211572702,41.0
+CamemBERT joint,mode,electronique,QUALITE_NEU,0.0,0.0,7.0
+CamemBERT joint,mode,electronique,QUALITE_POS,0.9235733160261462,0.004257995655066517,53.0
+CamemBERT joint,mode,electronique,SERVICE_NEG,0.0,0.0,4.0
+CamemBERT joint,mode,electronique,SERVICE_NEU,0.0,0.0,7.0
+CamemBERT joint,mode,electronique,SERVICE_POS,0.0,0.0,1.0
+CamemBERT joint,mode,mode,LIVRAISON_NEG,0.6570048309178743,0.0442760936710709,10.0
+CamemBERT joint,mode,mode,LIVRAISON_NEU,0.0,0.0,0.0
+CamemBERT joint,mode,mode,LIVRAISON_POS,0.9722222222222222,0.048112522432468864,11.0
+CamemBERT joint,mode,mode,PRIX_NEG,0.0,0.0,4.0
+CamemBERT joint,mode,mode,PRIX_NEU,0.0,0.0,3.0
+CamemBERT joint,mode,mode,PRIX_POS,0.9262187088274044,0.0668829520236999,10.0
+CamemBERT joint,mode,mode,QUALITE_NEG,0.9524709482186449,0.011339743390847725,41.0
+CamemBERT joint,mode,mode,QUALITE_NEU,0.0,0.0,4.0
+CamemBERT joint,mode,mode,QUALITE_POS,0.91951871657754,0.011478656649019117,42.0
+CamemBERT joint,mode,mode,SERVICE_NEG,0.0,0.0,5.0
+CamemBERT joint,mode,mode,SERVICE_NEU,0.0,0.0,6.0
+CamemBERT joint,mode,mode,SERVICE_POS,0.0,0.0,3.0
+CamemBERT pipeline,electronique,electronique,LIVRAISON_NEG,0.7378917378917379,0.2791005105532989,5.0
+CamemBERT pipeline,electronique,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+CamemBERT pipeline,electronique,electronique,LIVRAISON_POS,0.9138888888888889,0.03367876570272813,14.0
+CamemBERT pipeline,electronique,electronique,PRIX_NEG,0.806060606060606,0.1784537195677025,6.0
+CamemBERT pipeline,electronique,electronique,PRIX_NEU,0.0,0.0,0.0
+CamemBERT pipeline,electronique,electronique,PRIX_POS,0.976375046142488,0.02381166987503899,21.0
+CamemBERT pipeline,electronique,electronique,QUALITE_NEG,0.9086342630646428,0.024722996360565633,41.0
+CamemBERT pipeline,electronique,electronique,QUALITE_NEU,0.23948760790866053,0.04045834725405511,7.0
+CamemBERT pipeline,electronique,electronique,QUALITE_POS,0.9171227302068424,0.01687319419525078,53.0
+CamemBERT pipeline,electronique,electronique,SERVICE_NEG,0.2901960784313726,0.25378336764491666,4.0
+CamemBERT pipeline,electronique,electronique,SERVICE_NEU,0.48484848484848486,0.10497277621629557,7.0
+CamemBERT pipeline,electronique,electronique,SERVICE_POS,0.07407407407407407,0.12830005981991682,1.0
+CamemBERT pipeline,electronique,mode,LIVRAISON_NEG,0.7951447245564894,0.031097904146653317,10.0
+CamemBERT pipeline,electronique,mode,LIVRAISON_NEU,0.0,0.0,0.0
+CamemBERT pipeline,electronique,mode,LIVRAISON_POS,0.9044444444444445,0.08598018720956938,11.0
+CamemBERT pipeline,electronique,mode,PRIX_NEG,0.8592592592592593,0.051320023927966696,4.0
+CamemBERT pipeline,electronique,mode,PRIX_NEU,0.0,0.0,3.0
+CamemBERT pipeline,electronique,mode,PRIX_POS,1.0,0.0,10.0
+CamemBERT pipeline,electronique,mode,QUALITE_NEG,0.9220246238030095,0.03317197169078554,41.0
+CamemBERT pipeline,electronique,mode,QUALITE_NEU,0.08888888888888889,0.08388704928078611,4.0
+CamemBERT pipeline,electronique,mode,QUALITE_POS,0.9124800895432433,0.013823961478319418,42.0
+CamemBERT pipeline,electronique,mode,SERVICE_NEG,0.2777777777777778,0.2545875386086578,5.0
+CamemBERT pipeline,electronique,mode,SERVICE_NEU,0.4047619047619048,0.36654295996049174,6.0
+CamemBERT pipeline,electronique,mode,SERVICE_POS,0.14814814814814814,0.25660011963983365,3.0
+CamemBERT pipeline,mode,electronique,LIVRAISON_NEG,0.8232323232323232,0.09132899656578344,5.0
+CamemBERT pipeline,mode,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+CamemBERT pipeline,mode,electronique,LIVRAISON_POS,0.8823476702508962,0.04773782837769932,14.0
+CamemBERT pipeline,mode,electronique,PRIX_NEG,0.7727272727272728,0.23618874648666505,6.0
+CamemBERT pipeline,mode,electronique,PRIX_NEU,0.0,0.0,0.0
+CamemBERT pipeline,mode,electronique,PRIX_POS,0.9618957584924687,0.024742288314860292,21.0
+CamemBERT pipeline,mode,electronique,QUALITE_NEG,0.9171187462326703,0.009918313846838027,41.0
+CamemBERT pipeline,mode,electronique,QUALITE_NEU,0.310708898944193,0.15839258633876413,7.0
+CamemBERT pipeline,mode,electronique,QUALITE_POS,0.9073862312856024,0.001715363901008645,53.0
+CamemBERT pipeline,mode,electronique,SERVICE_NEG,0.8214285714285715,0.061858957413174175,4.0
+CamemBERT pipeline,mode,electronique,SERVICE_NEU,0.5373737373737374,0.1335168617523903,7.0
+CamemBERT pipeline,mode,electronique,SERVICE_POS,0.0,0.0,1.0
+CamemBERT pipeline,mode,mode,LIVRAISON_NEG,0.7467218771566597,0.0454230025449395,10.0
+CamemBERT pipeline,mode,mode,LIVRAISON_NEU,0.0,0.0,0.0
+CamemBERT pipeline,mode,mode,LIVRAISON_POS,0.8786696395392047,0.06772594366501909,11.0
+CamemBERT pipeline,mode,mode,PRIX_NEG,0.7851851851851852,0.1118493990410482,4.0
+CamemBERT pipeline,mode,mode,PRIX_NEU,0.0,0.0,3.0
+CamemBERT pipeline,mode,mode,PRIX_POS,0.9841269841269842,0.027492869961410787,10.0
+CamemBERT pipeline,mode,mode,QUALITE_NEG,0.9239769764306937,0.03769844147813819,41.0
+CamemBERT pipeline,mode,mode,QUALITE_NEU,0.22857142857142856,0.2060315014550851,4.0
+CamemBERT pipeline,mode,mode,QUALITE_POS,0.9523753276410964,0.020636696814710424,42.0
+CamemBERT pipeline,mode,mode,SERVICE_NEG,0.425925925925926,0.08486251286955254,5.0
+CamemBERT pipeline,mode,mode,SERVICE_NEU,0.09523809523809523,0.1649572197684645,6.0
+CamemBERT pipeline,mode,mode,SERVICE_POS,0.48888888888888893,0.4286067004885758,3.0
+TF-IDF + LR,electronique,electronique,LIVRAISON_NEG,0.3333333333333333,0.0,5.0
+TF-IDF + LR,electronique,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+TF-IDF + LR,electronique,electronique,LIVRAISON_POS,0.6363636363636364,0.0,14.0
+TF-IDF + LR,electronique,electronique,PRIX_NEG,0.0,0.0,6.0
+TF-IDF + LR,electronique,electronique,PRIX_NEU,0.0,0.0,0.0
+TF-IDF + LR,electronique,electronique,PRIX_POS,0.6451612903225806,0.0,21.0
+TF-IDF + LR,electronique,electronique,QUALITE_NEG,0.8571428571428572,0.0,41.0
+TF-IDF + LR,electronique,electronique,QUALITE_NEU,0.0,0.0,7.0
+TF-IDF + LR,electronique,electronique,QUALITE_POS,0.8571428571428571,0.0,53.0
+TF-IDF + LR,electronique,electronique,SERVICE_NEG,0.0,0.0,4.0
+TF-IDF + LR,electronique,electronique,SERVICE_NEU,0.25,0.0,7.0
+TF-IDF + LR,electronique,electronique,SERVICE_POS,0.0,0.0,1.0
+TF-IDF + LR,electronique,mode,LIVRAISON_NEG,0.4615384615384615,0.0,10.0
+TF-IDF + LR,electronique,mode,LIVRAISON_NEU,0.0,0.0,0.0
+TF-IDF + LR,electronique,mode,LIVRAISON_POS,0.625,0.0,11.0
+TF-IDF + LR,electronique,mode,PRIX_NEG,0.0,0.0,4.0
+TF-IDF + LR,electronique,mode,PRIX_NEU,0.0,0.0,3.0
+TF-IDF + LR,electronique,mode,PRIX_POS,0.7058823529411763,0.0,10.0
+TF-IDF + LR,electronique,mode,QUALITE_NEG,0.823529411764706,0.0,41.0
+TF-IDF + LR,electronique,mode,QUALITE_NEU,0.0,0.0,4.0
+TF-IDF + LR,electronique,mode,QUALITE_POS,0.8809523809523809,0.0,42.0
+TF-IDF + LR,electronique,mode,SERVICE_NEG,0.0,0.0,5.0
+TF-IDF + LR,electronique,mode,SERVICE_NEU,0.2857142857142857,0.0,6.0
+TF-IDF + LR,electronique,mode,SERVICE_POS,0.0,0.0,3.0
+TF-IDF + LR,mode,electronique,LIVRAISON_NEG,0.3333333333333333,0.0,5.0
+TF-IDF + LR,mode,electronique,LIVRAISON_NEU,0.0,0.0,1.0
+TF-IDF + LR,mode,electronique,LIVRAISON_POS,0.5,0.0,14.0
+TF-IDF + LR,mode,electronique,PRIX_NEG,0.0,0.0,6.0
+TF-IDF + LR,mode,electronique,PRIX_NEU,0.0,0.0,0.0
+TF-IDF + LR,mode,electronique,PRIX_POS,0.8333333333333334,0.0,21.0
+TF-IDF + LR,mode,electronique,QUALITE_NEG,0.8421052631578947,0.0,41.0
+TF-IDF + LR,mode,electronique,QUALITE_NEU,0.0,0.0,7.0
+TF-IDF + LR,mode,electronique,QUALITE_POS,0.8653846153846154,0.0,53.0
+TF-IDF + LR,mode,electronique,SERVICE_NEG,0.0,0.0,4.0
+TF-IDF + LR,mode,electronique,SERVICE_NEU,0.0,0.0,7.0
+TF-IDF + LR,mode,electronique,SERVICE_POS,0.0,0.0,1.0
+TF-IDF + LR,mode,mode,LIVRAISON_NEG,0.625,0.0,10.0
+TF-IDF + LR,mode,mode,LIVRAISON_NEU,0.0,0.0,0.0
+TF-IDF + LR,mode,mode,LIVRAISON_POS,0.7777777777777778,0.0,11.0
+TF-IDF + LR,mode,mode,PRIX_NEG,0.0,0.0,4.0
+TF-IDF + LR,mode,mode,PRIX_NEU,0.0,0.0,3.0
+TF-IDF + LR,mode,mode,PRIX_POS,0.9,0.0,10.0
+TF-IDF + LR,mode,mode,QUALITE_NEG,0.8533333333333334,0.0,41.0
+TF-IDF + LR,mode,mode,QUALITE_NEU,0.0,0.0,4.0
+TF-IDF + LR,mode,mode,QUALITE_POS,0.898876404494382,0.0,42.0
+TF-IDF + LR,mode,mode,SERVICE_NEG,0.28571428571428575,0.0,5.0
+TF-IDF + LR,mode,mode,SERVICE_NEU,0.2857142857142857,0.0,6.0
+TF-IDF + LR,mode,mode,SERVICE_POS,0.0,0.0,3.0

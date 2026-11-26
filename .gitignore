@@ -1,0 +1,39 @@
+# Environnements et caches locaux
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers locaux sensibles ou propres à l'éditeur
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Poids/checkpoints générés par les entraînements (les métriques et
+# prédictions de results/ restent versionnées pour l'article)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.joblib
+*.bin
+results/**/model_*/
+results/**/aspect_*/
+results/**/polarity_*/
+results/**/camembert_mlm_*/
+results/**/*.log
+
+# Modèles et caches téléchargés par Hugging Face / datasets
+.cache/
+hf_cache/
+hub/
+datasets_cache/

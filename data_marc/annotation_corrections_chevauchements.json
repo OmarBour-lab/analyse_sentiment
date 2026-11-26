@@ -1,0 +1,254 @@
+[
+  {
+    "task_id": 90,
+    "before": {
+      "start": 53,
+      "end": 108,
+      "text": "Pour le prix le chargeur n'est même pas de marque Apple",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 53,
+      "end": 65,
+      "text": "Pour le prix",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 90,
+    "before": {
+      "start": 53,
+      "end": 108,
+      "text": "Pour le prix le chargeur n'est même pas de marque Apple",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 78,
+      "end": 108,
+      "text": "n'est même pas de marque Apple",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 314,
+    "before": {
+      "start": 12,
+      "end": 51,
+      "text": "Déçu par la qualité/finition vu le prix",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 12,
+      "end": 40,
+      "text": "Déçu par la qualité/finition",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 314,
+    "before": {
+      "start": 12,
+      "end": 51,
+      "text": "Déçu par la qualité/finition vu le prix",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 41,
+      "end": 51,
+      "text": "vu le prix",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 317,
+    "before": {
+      "start": 90,
+      "end": 137,
+      "text": "Je mets 5 étoiles pour le produit et le vendeur",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 98,
+      "end": 123,
+      "text": "5 étoiles pour le produit",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 317,
+    "before": {
+      "start": 90,
+      "end": 137,
+      "text": "Je mets 5 étoiles pour le produit et le vendeur",
+      "aspect": "SERVICE",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 130,
+      "end": 137,
+      "text": "vendeur",
+      "aspect": "SERVICE",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 322,
+    "before": {
+      "start": 211,
+      "end": 291,
+      "text": "Je suis très étonnée d'une telle qualité pour une vitre d'iPhone SE à ce prix là",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 232,
+      "end": 251,
+      "text": "d'une telle qualité",
+      "aspect": "QUALITE",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 322,
+    "before": {
+      "start": 211,
+      "end": 291,
+      "text": "Je suis très étonnée d'une telle qualité pour une vitre d'iPhone SE à ce prix là",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 279,
+      "end": 291,
+      "text": "à ce prix là",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 877,
+    "before": {
+      "start": 0,
+      "end": 82,
+      "text": "Ce vendeur prend 40 euros de livraison au lieu des 2 euros annoncés grosse arnaque",
+      "aspect": "SERVICE",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 68,
+      "end": 82,
+      "text": "grosse arnaque",
+      "aspect": "SERVICE",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 877,
+    "before": {
+      "start": 0,
+      "end": 82,
+      "text": "Ce vendeur prend 40 euros de livraison au lieu des 2 euros annoncés grosse arnaque",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "after": {
+      "start": 17,
+      "end": 67,
+      "text": "40 euros de livraison au lieu des 2 euros annoncés",
+      "aspect": "PRIX",
+      "polarite": "NEG"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 906,
+    "before": {
+      "start": 16,
+      "end": 69,
+      "text": "Le rapport qualité prix, et la finition sont corrects",
+      "aspect": "PRIX",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 19,
+      "end": 39,
+      "text": "rapport qualité prix",
+      "aspect": "PRIX",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 906,
+    "before": {
+      "start": 16,
+      "end": 69,
+      "text": "Le rapport qualité prix, et la finition sont corrects",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 47,
+      "end": 69,
+      "text": "finition sont corrects",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 1054,
+    "before": {
+      "start": 46,
+      "end": 84,
+      "text": "Je recommande le produit et le vendeur",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 49,
+      "end": 70,
+      "text": "recommande le produit",
+      "aspect": "QUALITE",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  },
+  {
+    "task_id": 1054,
+    "before": {
+      "start": 46,
+      "end": 84,
+      "text": "Je recommande le produit et le vendeur",
+      "aspect": "SERVICE",
+      "polarite": "POS"
+    },
+    "after": {
+      "start": 74,
+      "end": 84,
+      "text": "le vendeur",
+      "aspect": "SERVICE",
+      "polarite": "POS"
+    },
+    "reason": "Réduction d’un chevauchement aspect-polarité incompatible pour BIO ; le JSON source est conservé intact."
+  }
+]
