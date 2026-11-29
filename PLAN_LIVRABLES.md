@@ -15,7 +15,7 @@
 | Erreurs : ironie, négation, implicite | Fait, support ironie limité | `results/analysis/`; seulement deux avis test annotés ironiques. |
 | Agrégation produit | Fait | Quatre exports test seed 42 sous `results/product_aggregation_*.jsonl`. |
 | Dashboard Streamlit | Retiré | Complément facultatif absent du cadre de rendu ; supprimé lors du nettoyage. |
-| Notebook unique entièrement exécuté | Sorties générées et validé ; à relancer dans Jupyter | `notebooks/absa_fr_adaptation.ipynb`, 32 cellules / 15 cellules de code, toutes exécutées séquentiellement et sorties visibles. Nbconvert a bloqué au lancement du kernel dans l’environnement Codex ; refaire une exécution réelle dans Jupyter ou Colab avant remise. |
+| Notebook unique entièrement exécuté | Version canonique remplacée ; cellules demandées exécutées | `notebooks/absa_fr_adaptation.ipynb` contient l’introduction corrigée et les scripts CamemBERT/DAPT. Seule la cellule ROOT et les cellules ajoutées du bloc modèles ont été exécutées ; `RUN_TRAINING=False`. Notebook validé, 45 cellules. |
 | Préparation de l’article ≤7 pages | Notes structurées prêtes ; article final non rédigé | `CONTENU_ARTICLE.md` rassemble corpus, annotations, méthode, résultats, limites, éthique, références et contrôles à finir. |
 
 ## Données et protocole figés

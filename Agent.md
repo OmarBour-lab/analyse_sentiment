@@ -48,7 +48,7 @@ Analyse de sentiment par aspect en français avec adaptation de domaine : détec
 | 16 | Analyse erreurs | **Fait** | 40 analyses de sous-groupes dans `results/analysis/`, erreurs par avis et flags. Petit support ironie signalé. |
 | 17 | Agrégation par produit | **Fait** | Quatre fichiers seed 42 du pipeline dans `results/product_aggregation_*.jsonl`. |
 | 18 | Dashboard Streamlit | **Retiré du périmètre final** | Complément facultatif de la liste initiale ; non demandé par le cadre du cours. Nettoyé à la demande de l’utilisateur. |
-| 19 | Notebook unique | **Exécuté et validé** | `notebooks/absa_fr_adaptation.ipynb`, 32 cellules dont 15 code, sorties présentes ; toutes les cellules de code exécutées en ordre dans le même espace Python et notebook validé. `nbconvert` a bloqué au lancement du kernel dans cet environnement ; à re-vérifier dans Jupyter utilisateur/Colab. |
+| 19 | Notebook de remise | **Version canonique remplacée et validée** | `notebooks/absa_fr_adaptation.ipynb` contient le nouveau notebook, son introduction corrigée et le code CamemBERT/DAPT. Cellule ROOT et nouvelles cellules du bloc modèles exécutées seulement ; `RUN_TRAINING=False`, aucun réentraînement. Un seul notebook est conservé. |
 | 20 | Article ≤7 pages | **À rédiger ensuite** | Volontairement non commencé, selon la demande de l’utilisateur. |
 
 ## Résultats principaux
@@ -101,7 +101,14 @@ Aucune autre précision n’est requise pour le travail informatique. L’étape
 - DAPT MLM évalué dans les deux transferts ; résultat négatif consigné. Pseudo-labeling : zéro candidat au seuil .75, aucun label peu fiable ajouté.
 - Ablation de 100 textes synthétiques dans le train du classifieur pipeline, test réel conservé ; résultats séparés et réserve d’annotation écrits.
 - Bootstrap, matrices par classe, analyses de sous-groupes et agrégations produit préparés. Le dashboard, `app.py`, `pseudo_label.py` et le script d’analyse unitaire redondant ont été supprimés comme compléments non requis.
-- Notebook unique étendu à 32 cellules, exécution séquentielle enregistrée, sorties et validation nbformat présentes. Tentative nbconvert interrompue car le kernel restait bloqué au démarrage.
+- Notebook unique étendu initialement à 32 cellules, exécution séquentielle enregistrée, sorties et validation nbformat présentes. Tentative nbconvert interrompue car le kernel restait bloqué au démarrage.
+
+## Journal — 2026-11-29
+
+- Le notebook ajouté `absa_fr_adaptation_complet.ipynb` a été examiné. Sa seule différence fonctionnelle était un bloc de cellules contenant des copies exactes des scripts d’entraînement racine et un lanceur désactivé (`RUN_TRAINING = False`).
+- Les cellules ajoutées ont été exécutées séquentiellement après la cellule définissant `ROOT`, sans relancer d’entraînement. Les scripts temporaires générés ont été supprimés après vérification qu’ils étaient identiques aux scripts racine.
+- Le contenu utile a été intégré au notebook canonique `notebooks/absa_fr_adaptation.ipynb` : une section résume les scripts source. Le doublon `absa_fr_adaptation_complet.ipynb` a été retiré ; il reste un notebook. Structure nbformat validée sans réexécuter toutes les cellules.
+- Nouveau notebook utilisateur avec introduction actualisée et implémentation CamemBERT/DAPT : cellule ROOT et cellules de code ajoutées dans le bloc exécutées seulement ; `RUN_TRAINING=False` vérifié avant lancement. Sorties enregistrées. Son contenu a remplacé le notebook canonique et le fichier séparé a été retiré ; un notebook unique de 45 cellules est conservé et validé nbformat.
 - Article final non rédigé ; notes préparatoires créées dans `CONTENU_ARTICLE.md` à la demande de l’utilisateur.
 - Nettoyage : retrait de `app.py`, Streamlit et de sa dépendance, du script pseudo-labeling non retenu, du statut vide correspondant, du script d’analyse unitaire redondant, des checkpoints/poids (environ 10,28 Go), des journaux d’exécution, modèles joblib et CSV secondaires redondants. Scripts nécessaires, données, annotations, prédictions, métriques, analyses d’erreurs et agrégation produit conservés.
 - `CONTENU_ARTICLE.md` rassemble la provenance, les annotations et κ, la méthode, les résultats 3 seeds, l’adaptation, les ablations, les limites, l’éthique, les références et les vérifications pré-soumission.
